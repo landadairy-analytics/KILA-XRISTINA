@@ -1,0 +1,8 @@
+streamlit
+openpyxl
+lxml
+pandas
+numpy
+pytesseract
+opencv-python-headless
+pypdfium2
